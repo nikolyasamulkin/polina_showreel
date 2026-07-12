@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Полина Давыдова, художник по реквизиту">
+    <title>Полина Давыдова — Художник по реквизиту</title>
+    <link rel="icon" href="data:,">
+    <link rel="preload" href="./public/images/polina-hero-poster.jpg" as="image">
+    <link rel="stylesheet" href="./src/styles.css?v=footer">
+  </head>
+  <body>
+    <main class="site-shell" id="top">
+      <header class="site-header" aria-label="Главная навигация">
+        <nav class="site-nav">
+          <div class="desktop-menu" aria-label="Разделы сайта">
+            <a href="#projects">Портфолио</a>
+            <a href="#about">Обо мне</a>
+            <a class="nav-cta" href="https://t.me/mmultraz" target="_blank" rel="noreferrer">Обсудить проект</a>
+          </div>
+
+          <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
+
+        <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+          <a href="#projects">Портфолио</a>
+          <a href="#about">Обо мне</a>
+        </div>
+      </header>
+
+      <section class="hero" aria-label="Первый экран">
+        <div class="hero-media" aria-hidden="true">
+          <video
+            class="hero-video"
+            src="./public/video/polina-hero.mp4"
+            poster="./public/images/polina-hero-poster.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+          ></video>
+          <img class="hero-poster" src="./public/images/polina-hero-poster.jpg" alt="">
+          <div class="hero-overlay"></div>
+          <div class="hero-noise"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="hero-kicker"><span></span>Художник по реквизиту<span></span></p>
+
+          <h1 class="hero-title" aria-label="Полина Давыдова">
+            <span class="word">
+              <span style="--i: 1">П</span><span style="--i: 2">о</span><span style="--i: 3">л</span><span style="--i: 4">и</span><span style="--i: 5">н</span><span style="--i: 6">а</span>
+            </span>
+            <span class="gap" aria-hidden="true"></span>
+            <span class="word">
+              <span style="--i: 7">Д</span><span style="--i: 8">а</span><span style="--i: 9">в</span><span style="--i: 10">ы</span><span style="--i: 11">д</span><span style="--i: 12">о</span><span style="--i: 13">в</span><span style="--i: 14">а</span>
+            </span>
+          </h1>
+
+          <div class="hero-copy">
+            <p>Создаю предметный мир героев для кино, сериалов и рекламы</p>
+            <p>Кино · Сериалы · Реклама · Клипы</p>
+            <p>Санкт-Петербург · Москва · выездные проекты</p>
+          </div>
+
+          <div class="hero-actions" aria-label="Основные действия">
+            <a class="primary-action" href="https://t.me/mmultraz" target="_blank" rel="noreferrer">
+              <span>Обсудить проект</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="secondary-action" href="#projects">Смотреть работы</a>
+          </div>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true">
+          <i></i>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="projects-inner">
+          <div class="section-heading reveal-on-scroll">
+            <span>Портфолио</span>
+            <h2 id="projects-title">Проекты</h2>
+          </div>
+
+          <div class="projects-list" data-projects-list></div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-inner">
+          <div class="about-grid">
+            <div class="about-heading reveal-on-scroll">
+              <span data-about-kicker></span>
+              <h2 id="about-title" data-about-title></h2>
+              <figure class="about-photo">
+                <img data-about-image width="900" height="1200" loading="lazy" decoding="async">
+              </figure>
+            </div>
+
+            <div class="about-body">
+              <div class="about-copy" data-about-paragraphs></div>
+              <div class="about-stats" data-about-stats></div>
+              <a class="about-telegram" data-about-telegram target="_blank" rel="noopener noreferrer"></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Подвал сайта">
+      <p data-footer-copy></p>
+    </footer>
+
+    <script type="module" src="./src/main.js?v=footer"></script>
+  </body>
+</html>
