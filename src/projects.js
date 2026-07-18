@@ -125,8 +125,8 @@ export const projects = [
     title: "Майор и Меймун. 2 сезон",
     titleLines: ["Майор и Меймун", "2 сезон"],
     type: "Сериал",
-    year: "2027",
-    role: "Художник по реквизиту",
+    year: "2025",
+    role: "Ассистент художника по реквизиту",
     status: "В производстве",
     cover: "./public/images/projects/mayor-i-meymun.webp",
     gallery: [
