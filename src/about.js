@@ -17,7 +17,7 @@ export const about = {
     },
     {
       key: "period",
-      value: "2023–2027",
+      value: "2023–2026",
       label: "Период представленных работ",
     },
     {
